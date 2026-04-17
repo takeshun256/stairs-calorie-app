@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { FunFacts as FunFactsData } from '../utils/calorie'
+import type { FunFacts as FunFactsData } from '../utils/calorie'
 
 interface Props {
   facts: FunFactsData
